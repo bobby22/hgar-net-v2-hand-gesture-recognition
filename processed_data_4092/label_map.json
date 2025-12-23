@@ -1,0 +1,421 @@
+{
+  "0": {
+    "coarse_id": 0,
+    "subclasses": {
+      "002": {
+        "local_id": 0,
+        "global_id": 0
+      },
+      "003": {
+        "local_id": 1,
+        "global_id": 1
+      },
+      "004": {
+        "local_id": 2,
+        "global_id": 2
+      },
+      "005": {
+        "local_id": 3,
+        "global_id": 3
+      },
+      "006": {
+        "local_id": 4,
+        "global_id": 4
+      },
+      "007": {
+        "local_id": 5,
+        "global_id": 5
+      },
+      "008": {
+        "local_id": 6,
+        "global_id": 6
+      },
+      "009": {
+        "local_id": 7,
+        "global_id": 7
+      },
+      "010": {
+        "local_id": 8,
+        "global_id": 8
+      },
+      "011": {
+        "local_id": 9,
+        "global_id": 9
+      }
+    }
+  },
+  "1": {
+    "coarse_id": 1,
+    "subclasses": {
+      "022": {
+        "local_id": 0,
+        "global_id": 10
+      },
+      "023": {
+        "local_id": 1,
+        "global_id": 11
+      },
+      "024": {
+        "local_id": 2,
+        "global_id": 12
+      },
+      "025": {
+        "local_id": 3,
+        "global_id": 13
+      },
+      "026": {
+        "local_id": 4,
+        "global_id": 14
+      },
+      "027": {
+        "local_id": 5,
+        "global_id": 15
+      },
+      "028": {
+        "local_id": 6,
+        "global_id": 16
+      },
+      "030": {
+        "local_id": 7,
+        "global_id": 17
+      },
+      "031": {
+        "local_id": 8,
+        "global_id": 18
+      },
+      "032": {
+        "local_id": 9,
+        "global_id": 19
+      }
+    }
+  },
+  "2": {
+    "coarse_id": 2,
+    "subclasses": {
+      "048": {
+        "local_id": 0,
+        "global_id": 20
+      },
+      "049": {
+        "local_id": 1,
+        "global_id": 21
+      },
+      "050": {
+        "local_id": 2,
+        "global_id": 22
+      },
+      "051": {
+        "local_id": 3,
+        "global_id": 23
+      },
+      "052": {
+        "local_id": 4,
+        "global_id": 24
+      },
+      "053": {
+        "local_id": 5,
+        "global_id": 25
+      },
+      "054": {
+        "local_id": 6,
+        "global_id": 26
+      },
+      "055": {
+        "local_id": 7,
+        "global_id": 27
+      },
+      "056": {
+        "local_id": 8,
+        "global_id": 28
+      },
+      "057": {
+        "local_id": 9,
+        "global_id": 29
+      }
+    }
+  },
+  "3": {
+    "coarse_id": 3,
+    "subclasses": {
+      "065": {
+        "local_id": 0,
+        "global_id": 30
+      },
+      "066": {
+        "local_id": 1,
+        "global_id": 31
+      },
+      "067": {
+        "local_id": 2,
+        "global_id": 32
+      },
+      "068": {
+        "local_id": 3,
+        "global_id": 33
+      },
+      "069": {
+        "local_id": 4,
+        "global_id": 34
+      },
+      "070": {
+        "local_id": 5,
+        "global_id": 35
+      },
+      "071": {
+        "local_id": 6,
+        "global_id": 36
+      },
+      "072": {
+        "local_id": 7,
+        "global_id": 37
+      },
+      "073": {
+        "local_id": 8,
+        "global_id": 38
+      },
+      "074": {
+        "local_id": 9,
+        "global_id": 39
+      }
+    }
+  },
+  "4": {
+    "coarse_id": 4,
+    "subclasses": {
+      "077": {
+        "local_id": 0,
+        "global_id": 40
+      },
+      "078": {
+        "local_id": 1,
+        "global_id": 41
+      },
+      "079": {
+        "local_id": 2,
+        "global_id": 42
+      },
+      "080": {
+        "local_id": 3,
+        "global_id": 43
+      },
+      "084": {
+        "local_id": 4,
+        "global_id": 44
+      },
+      "085": {
+        "local_id": 5,
+        "global_id": 45
+      },
+      "094": {
+        "local_id": 6,
+        "global_id": 46
+      },
+      "095": {
+        "local_id": 7,
+        "global_id": 47
+      }
+    }
+  },
+  "5": {
+    "coarse_id": 5,
+    "subclasses": {
+      "108": {
+        "local_id": 0,
+        "global_id": 48
+      },
+      "109": {
+        "local_id": 1,
+        "global_id": 49
+      },
+      "110": {
+        "local_id": 2,
+        "global_id": 50
+      },
+      "111": {
+        "local_id": 3,
+        "global_id": 51
+      },
+      "112": {
+        "local_id": 4,
+        "global_id": 52
+      },
+      "113": {
+        "local_id": 5,
+        "global_id": 53
+      },
+      "114": {
+        "local_id": 6,
+        "global_id": 54
+      },
+      "115": {
+        "local_id": 7,
+        "global_id": 55
+      },
+      "116": {
+        "local_id": 8,
+        "global_id": 56
+      },
+      "117": {
+        "local_id": 9,
+        "global_id": 57
+      }
+    }
+  },
+  "6": {
+    "coarse_id": 6,
+    "subclasses": {
+      "124": {
+        "local_id": 0,
+        "global_id": 58
+      },
+      "125": {
+        "local_id": 1,
+        "global_id": 59
+      },
+      "126": {
+        "local_id": 2,
+        "global_id": 60
+      },
+      "127": {
+        "local_id": 3,
+        "global_id": 61
+      },
+      "128": {
+        "local_id": 4,
+        "global_id": 62
+      },
+      "129": {
+        "local_id": 5,
+        "global_id": 63
+      },
+      "130": {
+        "local_id": 6,
+        "global_id": 64
+      },
+      "131": {
+        "local_id": 7,
+        "global_id": 65
+      },
+      "132": {
+        "local_id": 8,
+        "global_id": 66
+      },
+      "133": {
+        "local_id": 9,
+        "global_id": 67
+      }
+    }
+  },
+  "7": {
+    "coarse_id": 7,
+    "subclasses": {
+      "134": {
+        "local_id": 0,
+        "global_id": 68
+      },
+      "135": {
+        "local_id": 1,
+        "global_id": 69
+      },
+      "136": {
+        "local_id": 2,
+        "global_id": 70
+      },
+      "145": {
+        "local_id": 3,
+        "global_id": 71
+      },
+      "146": {
+        "local_id": 4,
+        "global_id": 72
+      },
+      "147": {
+        "local_id": 5,
+        "global_id": 73
+      },
+      "148": {
+        "local_id": 6,
+        "global_id": 74
+      }
+    }
+  },
+  "8": {
+    "coarse_id": 8,
+    "subclasses": {
+      "242": {
+        "local_id": 0,
+        "global_id": 75
+      },
+      "243": {
+        "local_id": 1,
+        "global_id": 76
+      },
+      "244": {
+        "local_id": 2,
+        "global_id": 77
+      },
+      "245": {
+        "local_id": 3,
+        "global_id": 78
+      },
+      "246": {
+        "local_id": 4,
+        "global_id": 79
+      },
+      "247": {
+        "local_id": 5,
+        "global_id": 80
+      },
+      "248": {
+        "local_id": 6,
+        "global_id": 81
+      },
+      "249": {
+        "local_id": 7,
+        "global_id": 82
+      },
+      "250": {
+        "local_id": 8,
+        "global_id": 83
+      },
+      "251": {
+        "local_id": 9,
+        "global_id": 84
+      }
+    }
+  },
+  "9": {
+    "coarse_id": 9,
+    "subclasses": {
+      "368": {
+        "local_id": 0,
+        "global_id": 85
+      },
+      "369": {
+        "local_id": 1,
+        "global_id": 86
+      },
+      "370": {
+        "local_id": 2,
+        "global_id": 87
+      },
+      "371": {
+        "local_id": 3,
+        "global_id": 88
+      },
+      "372": {
+        "local_id": 4,
+        "global_id": 89
+      },
+      "373": {
+        "local_id": 5,
+        "global_id": 90
+      },
+      "374": {
+        "local_id": 6,
+        "global_id": 91
+      }
+    }
+  },
+  "N_GLOBAL_FINE_CLASSES": 92
+}
